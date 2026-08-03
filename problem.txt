@@ -1,0 +1,10 @@
+1. What is the core purpose of Tastemaker?
+The core purpose of Tastemaker is to provide a single, clean, personal web page where I can log and display my absolute favorite movies, TV shows, and video games so that friends can instantly see my recommendations without scrolling through messy text lists or bloated rating platforms.
+
+2. What are the 3 main features it must have to be useful?
+- A simple input form that lets me quickly type a media title and select its type (Movie, TV Show, or Game).
+- A clean visual grid display that automatically separates and organizes my entries into distinct columns or cards using color-coded categories.
+- Data persistence (Local Storage), which ensures that my saved collection stays safely saved on the screen even if I refresh the browser page or close the window.
+
+3. What is 1 thing we should exclude for now to keep it simple?
+We will completely exclude user registration and user accounts (login/password authentication). The app will run purely locally for one single user per browser, keeping the system lightweight and easy to build.

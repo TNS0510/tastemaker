@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tastemaker Prototype Spec</title>
+    <style>
+        body { font-family: sans-serif; margin: 40px; background: #f4f4f9; color: #333; }
+        max-width { max-width: 800px; margin: 0 auto; }
+        .form-section { background: white; padding: 20px; border-radius: 8px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .media-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; }
+        .card { background: white; padding: 15px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .tag { display: inline-block; background: #e0e0e0; padding: 2px 8px; border-radius: 4px; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+    <div style="max-width: 800px; margin: 0 auto;">
+        <header>
+            <h1>Tastemaker Dashboard</h1>
+            <p>Your ultimate personal media showcase.</p>
+        </header>
+
+        <!-- Form Section -->
+        <section class="form-section">
+            <h3>Add New Favorite</h3>
+            <form id="mediaForm">
+                <div style="margin-bottom: 10px;">
+                    <label>Title:</label><br>
+                    <input type="text" id="title" style="width: 100%; padding: 8px;" placeholder="e.g., Inception, The Witcher 3">
+                </div>
+                <div style="margin-bottom: 10px;">
+                    <label>Type:</label><br>
+                    <select id="type" style="width: 100%; padding: 8px;">
+                        <option value="Movie">Movie</option>
+                        <option value="TV Show">TV Show</option>
+                        <option value="Game">Game</option>
+                    </select>
+                </div>
+                <button type="submit" style="padding: 10px 20px; background: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer;">Add to Collection</button>
+            </form>
+        </section>
+
+        <!-- Display Section -->
+        <h2>My Collection</h2>
+        <div class="media-grid">
+            <!-- Example Card -->
+            <div class="card">
+                <span class="tag">Movie</span>
+                <h3>Interstellar</h3>
+                <p>A masterpiece of space, time, and human emotion.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

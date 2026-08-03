@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tastemaker - Share Your Favorites</title>
+    <!-- We link our upcoming stylesheet here -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="app-header">
+            <h1>Tastemaker</h1>
+            <p>Your curated collection of favorite movies, TV shows, and games.</p>
+        </header>
+
+        <main class="app-content">
+            <!-- Form to add new favorites -->
+            <section class="form-container">
+                <h2>Add a Favorite</h2>
+                <form id="media-form">
+                    <div class="form-group">
+                        <label for="media-title">Title</label>
+                        <input type="text" id="media-title" required placeholder="e.g., Inception, Halo, Breaking Bad">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="media-type">Type</label>
+                        <select id="media-type">
+                            <option value="Movie">Movie</option>
+                            <option value="TV Show">TV Show</option>
+                            <option value="Game">Game</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Add to Collection</button>
+                </form>
+            </section>
+
+           <!-- Display Area -->
+            <section class="collection-container">
+                <h2>My Collection</h2>
+                
+                <!-- NEW: Filter Buttons Control Bar -->
+                <div class="filter-bar" style="margin-bottom: 1.5rem; display: flex; gap: 0.5rem;">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="Movie">Movies</button>
+                    <button class="filter-btn" data-filter="TV Show">TV Shows</button>
+                    <button class="filter-btn" data-filter="Game">Games</button>
+                </div>
+
+                <div id="media-grid" class="media-grid">
+                    <!-- Cards will be dynamically inserted here by JavaScript later -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- We link our upcoming JavaScript logic here -->
+    <script src="app.js"></script>
+</body>
+</html>
